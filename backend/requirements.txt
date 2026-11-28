@@ -1,0 +1,9 @@
+fastapi==0.115.*
+uvicorn[standard]==0.32.*
+python-multipart>=0.0.12
+pydantic-settings>=2.6
+supabase>=2.10
+google-genai>=1.0
+pymupdf>=1.24
+tenacity>=9.0
+pytest>=8.3
